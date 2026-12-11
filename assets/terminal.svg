@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Aryaman Futane — application and AI security</title>
+<desc id="desc">A minimal charcoal banner with Aryaman Futane's name and a focus on application security, AI systems, and security tooling.</desc>
+<rect x="1" y="1" width="1198" height="318" rx="12" fill="#11161d" stroke="#2b333e"/>
+<rect x="49" y="51" width="24" height="3" rx="1.5" fill="#8bd5dc"/>
+<text x="87" y="58" fill="#9ba8b8" font-family="Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="2">APPLICATION &amp; AI SECURITY</text>
+<text x="46" y="158" fill="#f0f3f7" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="600" letter-spacing="-2">Aryaman Futane</text>
+<text x="49" y="205" fill="#a9b5c4" font-family="Arial, Helvetica, sans-serif" font-size="23">Building security tools. Making findings understandable.</text>
+<path d="M49 249H1151" stroke="#29323e"/>
+<text x="49" y="282" fill="#8090a3" font-family="Consolas, 'Liberation Mono', monospace" font-size="13">AI SYSTEMS</text>
+<circle cx="166" cy="277" r="2" fill="#536273"/>
+<text x="185" y="282" fill="#8090a3" font-family="Consolas, 'Liberation Mono', monospace" font-size="13">SECURITY TOOLING</text>
+<circle cx="344" cy="277" r="2" fill="#536273"/>
+<text x="363" y="282" fill="#8090a3" font-family="Consolas, 'Liberation Mono', monospace" font-size="13">CTF WRITEUPS</text>
+</svg>

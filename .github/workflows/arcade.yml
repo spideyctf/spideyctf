@@ -1,0 +1,44 @@
+name: Update contribution arcade
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/arcade.yml
+  schedule:
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-arcade
+  cancel-in-progress: false
+
+jobs:
+  pacman:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Generate Pac-Man from my contributions
+        uses: abozanona/pacman-contribution-graph@70945878b1118303b37b88060fc7145e1a57d7b1
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          games: pacman
+          player_style: opportunistic
+
+      - name: Check both theme variants
+        run: |
+          test -s dist/pacman-contribution-graph.svg
+          test -s dist/pacman-contribution-graph-dark.svg
+
+      - name: Publish arcade images
+        uses: crazy-max/ghaction-github-pages@df5cc2bfa78282ded844b354faee141f06b41865 # v4.2.0
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: true
+          commit_message: 'Refresh contribution arcade'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

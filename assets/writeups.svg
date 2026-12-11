@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="240" viewBox="0 0 380 240" role="img" aria-labelledby="title">
+<title id="title">DawgCTF — Challenge writeups and notes from my CTF solves.</title>
+<rect x="1" y="1" width="378" height="238" rx="10" fill="#11161d" stroke="#2b333e"/>
+<text x="24" y="36" fill="#8393a6" font-family="Consolas, monospace" font-size="11" letter-spacing=".5">03 / SECURITY RESEARCH</text>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="23" y="88" fill="#edf2f7" font-size="30" font-weight="600">DawgCTF</text>
+<text x="24" y="124" fill="#a9b5c4" font-size="16">Challenge writeups and notes</text>
+<text x="24" y="149" fill="#a9b5c4" font-size="16">from my CTF solves.</text>
+</g>
+<path d="M24 178H356" stroke="#29323e"/>
+<text x="24" y="211" fill="#8393a6" font-family="Consolas, monospace" font-size="11">CTF / WRITEUPS</text>
+<text x="356" y="211" fill="#8bd5dc" font-family="Consolas, monospace" text-anchor="end" font-size="11">READ WRITEUPS ↗</text>
+</svg>

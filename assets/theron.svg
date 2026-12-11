@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="240" viewBox="0 0 380 240" role="img" aria-labelledby="title">
+<title id="title">Theron — Security analysis for AI apps and agents. Inspectable findings.</title>
+<rect x="1" y="1" width="378" height="238" rx="10" fill="#11161d" stroke="#2b333e"/>
+<text x="24" y="36" fill="#8393a6" font-family="Consolas, monospace" font-size="11" letter-spacing=".5">01 / APPLICATION SECURITY</text>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="23" y="88" fill="#edf2f7" font-size="30" font-weight="600">Theron</text>
+<text x="24" y="124" fill="#a9b5c4" font-size="16">Security analysis for AI apps</text>
+<text x="24" y="149" fill="#a9b5c4" font-size="16">and agents. Inspectable findings.</text>
+</g>
+<path d="M24 178H356" stroke="#29323e"/>
+<text x="24" y="211" fill="#8393a6" font-family="Consolas, monospace" font-size="11">PYTHON / AI SYSTEMS</text>
+<text x="356" y="211" fill="#8bd5dc" font-family="Consolas, monospace" text-anchor="end" font-size="11">VIEW PROJECT ↗</text>
+</svg>
