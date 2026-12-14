@@ -8,3 +8,8 @@
 - Lately most interested in AI security and agentic systems
 
 [ctf writeups](https://github.com/spideyctf/DawgCTF-2026-Writeups) · [theron](https://github.com/spideyctf/theron)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spideyctf/spideyctf/output/skyline-dark.svg">
+  <img alt="My contributions over the last year as a 3D skyline" src="https://raw.githubusercontent.com/spideyctf/spideyctf/output/skyline.svg">
+</picture>

@@ -1,0 +1,45 @@
+name: Update contribution skyline
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/contribution-skyline.yml
+      - .github/scripts/skyline.py
+  schedule:
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-skyline
+  cancel-in-progress: false
+
+jobs:
+  skyline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Draw the skyline from my contributions
+        run: python3 .github/scripts/skyline.py --login "${{ github.repository_owner }}" --out dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Check both theme variants
+        run: |
+          test -s dist/skyline.svg
+          test -s dist/skyline-dark.svg
+
+      - name: Publish skyline images
+        uses: crazy-max/ghaction-github-pages@df5cc2bfa78282ded844b354faee141f06b41865 # v4.2.0
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: true
+          commit_message: 'Refresh contribution skyline'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
