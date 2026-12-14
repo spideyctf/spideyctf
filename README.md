@@ -1,4 +1,4 @@
-## TL;DR
+## Aryaman Futane
 
 - Working in InfoSec at Bajaj Finserv Health: detection engineering, threat hunting and incident response
 - Day to day in Microsoft Sentinel, Defender XDR, KQL and Azure
